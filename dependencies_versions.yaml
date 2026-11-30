@@ -38,7 +38,7 @@
 - group: "io.appmetrica.analytics"
   name: "push-provider-rustore"
   dependencies:
-  - repository: "https://artifactory-external.vkpartner.ru/artifactory/maven"
+  - repository: "https://nexus-external.rustore.ru/repository/maven-rustore-exposed/"
     group: "ru.rustore.sdk"
     name: "pushclient"
     from: "2.0.0"
