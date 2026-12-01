@@ -26,6 +26,6 @@ dependencies {
     implementation(pushLibs.appMetricaAarCheck)
     implementation(pushLibs.appMetricaAndroidLibrary)
     implementation(pushLibs.appMetricaJacoco)
-    implementation(pushLibs.appMetricaMavenCentralPublish)
+    implementation(pushLibs.appMetricaMavenBundlePublish)
     implementation(pushLibs.appMetricaNoLogs)
 }

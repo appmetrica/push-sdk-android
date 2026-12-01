@@ -3,6 +3,8 @@ pluginManagement {
         google()
         mavenCentral()
         gradlePluginPortal()
+        // For AppMetrica Gradle plugins
+        maven("https://ads.maven.yandex.net/")
     }
 }
 
@@ -14,6 +16,8 @@ dependencyResolutionManagement {
         mavenCentral()
         maven("https://developer.huawei.com/repo")
         maven("https://nexus-external.rustore.ru/repository/maven-rustore-exposed/")
+        // For AppMetrica Gradle plugins
+        maven("https://ads.maven.yandex.net/")
     }
     versionCatalogs {
         create("pushLibs") {
